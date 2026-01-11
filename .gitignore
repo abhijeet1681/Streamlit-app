@@ -1,0 +1,63 @@
+# --------------------
+# Python
+# --------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+pip-wheel-metadata/
+*.log
+
+# --------------------
+# Virtual Environment
+# --------------------
+venv/
+.venv/
+env/
+ENV/
+
+# --------------------
+# Streamlit
+# --------------------
+.streamlit/
+.streamlit/secrets.toml
+
+# --------------------
+# OS / Editor files
+# --------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+
+# --------------------
+# Chroma / Vector DB (Local Data)
+# --------------------
+data/chroma/
+
+# --------------------
+# Uploaded Files (PDFs)
+# --------------------
+data/uploads/
+
+# --------------------
+# Environment / Secrets
+# --------------------
+.env
+
+# --------------------
+# Jupyter / Notebooks
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# Logs / Temp
+# --------------------
+*.tmp
+*.cache
